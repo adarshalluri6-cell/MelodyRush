@@ -235,10 +235,10 @@
         "likes": 0,
         "comments": 1,
         "subs": 0,
-        "avg_view_pct": 23.65,
-        "minutes": 306
+        "avg_view_pct": 21.87,
+        "minutes": 309
       },
-      "score": 2.3169
+      "score": 2.2902
     },
     {
       "id": "ZI6YaZwrfiQ",
@@ -339,6 +339,27 @@
       "duration": 7077,
       "songs": 42,
       "keyword": "lofi hip hop for study",
+      "thumb": "A",
+      "metrics": {
+        "views": 1,
+        "likes": 0,
+        "comments": 1,
+        "subs": 0,
+        "avg_view_pct": 71.67,
+        "minutes": 84
+      }
+    },
+    {
+      "id": "khCh8BsJXgA",
+      "date": "2026-12-25T01:31:58.325350+00:00",
+      "niche": "lofi",
+      "persona": "playlist",
+      "genre": "lofi",
+      "theme": "rainy night focus",
+      "title": "Lofi Hip Hop Study Music 1 Hour | Rainy Night Focus (2 Hours)",
+      "duration": 7074,
+      "songs": 42,
+      "keyword": "lofi hip hop study music 1 hour",
       "thumb": "A"
     }
   ],
