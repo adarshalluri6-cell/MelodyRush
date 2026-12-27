@@ -45,14 +45,14 @@
       "title": "Did We Give Up Too Soon? - Jax Calloway (Lyrics)",
       "duration": 178,
       "metrics": {
-        "views": 100,
+        "views": 101,
         "likes": 0,
         "comments": 1,
         "subs": 2,
-        "avg_view_pct": 24.85,
-        "minutes": 63
+        "avg_view_pct": 24.79,
+        "minutes": 64
       },
-      "score": 3.4789
+      "score": 3.4844
     },
     {
       "id": "1bnwtjNAh8s",
@@ -341,13 +341,14 @@
       "keyword": "lofi hip hop for study",
       "thumb": "A",
       "metrics": {
-        "views": 1,
+        "views": 3,
         "likes": 0,
         "comments": 1,
         "subs": 0,
         "avg_view_pct": 71.67,
         "minutes": 84
-      }
+      },
+      "score": 2.8453
     },
     {
       "id": "khCh8BsJXgA",
@@ -359,6 +360,27 @@
       "title": "Lofi Hip Hop Study Music 1 Hour | Rainy Night Focus (2 Hours)",
       "duration": 7074,
       "songs": 42,
+      "keyword": "lofi hip hop study music 1 hour",
+      "thumb": "A",
+      "metrics": {
+        "views": 8,
+        "likes": 0,
+        "comments": 1,
+        "subs": 0,
+        "avg_view_pct": 28.29,
+        "minutes": 266
+      }
+    },
+    {
+      "id": "YhOWc0mlsUU",
+      "date": "2026-12-27T02:05:46.963855+00:00",
+      "niche": "lofi",
+      "persona": "playlist",
+      "genre": "lofi",
+      "theme": "rainy night focus",
+      "title": "Lofi Hip Hop Study Music 1 Hour | Rainy Night Focus (2 Hours)",
+      "duration": 7141,
+      "songs": 43,
       "keyword": "lofi hip hop study music 1 hour",
       "thumb": "A"
     }
