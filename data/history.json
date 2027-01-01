@@ -27,14 +27,14 @@
       "title": "She caught him lying and did this instead... (Lyrics)",
       "duration": 172,
       "metrics": {
-        "views": 104,
+        "views": 105,
         "likes": 2,
         "comments": 3,
         "subs": 0,
         "avg_view_pct": 16.46,
         "minutes": 45
       },
-      "score": 3.2247
+      "score": 3.2251
     },
     {
       "id": "UTF8J53xu5w",
@@ -49,10 +49,10 @@
         "likes": 0,
         "comments": 1,
         "subs": 2,
-        "avg_view_pct": 24.79,
+        "avg_view_pct": 24.55,
         "minutes": 64
       },
-      "score": 3.4907
+      "score": 3.4871
     },
     {
       "id": "1bnwtjNAh8s",
@@ -64,14 +64,14 @@
       "duration": 3667,
       "songs": 1,
       "metrics": {
-        "views": 108,
+        "views": 109,
         "likes": 2,
         "comments": 1,
         "subs": 1,
         "avg_view_pct": 12.38,
         "minutes": 643
       },
-      "score": 3.2062
+      "score": 3.211
     },
     {
       "id": "UMdBEi5a_JU",
@@ -83,14 +83,14 @@
       "duration": 3625,
       "songs": 1,
       "metrics": {
-        "views": 72,
+        "views": 74,
         "likes": 1,
         "comments": 1,
         "subs": 0,
         "avg_view_pct": 12.85,
         "minutes": 481
       },
-      "score": 2.4525
+      "score": 2.4635
     },
     {
       "id": "Z-hqtKnZWUQ",
@@ -348,7 +348,7 @@
         "avg_view_pct": 71.67,
         "minutes": 84
       },
-      "score": 2.6327
+      "score": 2.5633
     },
     {
       "id": "khCh8BsJXgA",
@@ -367,10 +367,10 @@
         "likes": 0,
         "comments": 1,
         "subs": 0,
-        "avg_view_pct": 28.29,
-        "minutes": 266
+        "avg_view_pct": 22.66,
+        "minutes": 267
       },
-      "score": 2.7256
+      "score": 2.4288
     },
     {
       "id": "YhOWc0mlsUU",
@@ -392,7 +392,7 @@
         "avg_view_pct": 14.400000000000002,
         "minutes": 51
       },
-      "score": 2.2716
+      "score": 2.0076
     },
     {
       "id": "sKKnTmq5cMQ",
@@ -405,6 +405,27 @@
       "duration": 7202,
       "songs": 43,
       "keyword": "lofi study music",
+      "thumb": "A",
+      "metrics": {
+        "views": 4,
+        "likes": 0,
+        "comments": 1,
+        "subs": 0,
+        "avg_view_pct": 32.22,
+        "minutes": 154
+      }
+    },
+    {
+      "id": "oABxSCOfajQ",
+      "date": "2027-01-01T02:32:06.602011+00:00",
+      "niche": "jazz",
+      "persona": "playlist",
+      "genre": "jazz",
+      "theme": "cozy evening focus",
+      "title": "Cafe Jazz Study Music | Cozy Evening Focus (2 Hours)",
+      "duration": 7071,
+      "songs": 43,
+      "keyword": "cafe jazz study music",
       "thumb": "A"
     }
   ],
